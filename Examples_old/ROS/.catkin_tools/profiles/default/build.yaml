@@ -2,7 +2,8 @@ authors: []
 blacklist: []
 build_space: build
 catkin_make_args: []
-cmake_args: []
+cmake_args:
+- -DPangolin_DIR=/home/wsa/slam_ws/third_party/Pangolin/build/src
 devel_layout: linked
 devel_space: devel
 extend_path: null

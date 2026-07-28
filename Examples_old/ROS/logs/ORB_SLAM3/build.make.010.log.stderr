@@ -1,0 +1,480 @@
+In file included from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:37,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Converter.h:26,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Frame.h:33,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/KeyFrame.h:28,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/MapPoint.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/FrameDrawer.h:24,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Viewer.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Tracking.h:26,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/System.h:31,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Examples_old/ROS/src/ORB_SLAM3/src/ros_mono_inertial.cc:34:
+/home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/g2o/g2o/types/../core/base_vertex.h:62:74: warning: ‘Eigen::AlignedBit’ is deprecated [-Wdeprecated-declarations]
+   62 |     typedef Eigen::Map<Matrix<double, D, D>, Matrix<double,D,D>::Flags & AlignedBit ? Aligned : Unaligned >  HessianBlockType;
+      |                                                                          ^~~~~~~~~~
+In file included from /usr/include/eigen3/Eigen/Core:363,
+                 from /usr/include/eigen3/Eigen/LU:11,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/Sophus/sophus/so2.hpp:12,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/Sophus/sophus/se2.hpp:7,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/Sophus/sophus/geometry.hpp:7,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Frame.h:28,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/KeyFrame.h:28,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/MapPoint.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/FrameDrawer.h:24,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Viewer.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Tracking.h:26,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/System.h:31,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Examples_old/ROS/src/ORB_SLAM3/src/ros_mono_inertial.cc:34:
+/usr/include/eigen3/Eigen/src/Core/util/Constants.h:162:37: note: declared here
+  162 | EIGEN_DEPRECATED const unsigned int AlignedBit = 0x80;
+      |                                     ^~~~~~~~~~
+In file included from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Converter.h:26,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Frame.h:33,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/KeyFrame.h:28,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/MapPoint.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/FrameDrawer.h:24,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Viewer.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Tracking.h:26,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/System.h:31,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Examples_old/ROS/src/ORB_SLAM3/src/ros_mono_inertial.cc:34:
+/home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:59:82: warning: ‘Eigen::AlignedBit’ is deprecated [-Wdeprecated-declarations]
+   59 |       typedef Eigen::Map<Matrix<double, Di, Dj>, Matrix<double, Di, Dj>::Flags & AlignedBit ? Aligned : Unaligned > HessianBlockType;
+      |                                                                                  ^~~~~~~~~~
+In file included from /usr/include/eigen3/Eigen/Core:363,
+                 from /usr/include/eigen3/Eigen/LU:11,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/Sophus/sophus/so2.hpp:12,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/Sophus/sophus/se2.hpp:7,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/Sophus/sophus/geometry.hpp:7,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Frame.h:28,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/KeyFrame.h:28,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/MapPoint.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/FrameDrawer.h:24,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Viewer.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Tracking.h:26,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/System.h:31,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Examples_old/ROS/src/ORB_SLAM3/src/ros_mono_inertial.cc:34:
+/usr/include/eigen3/Eigen/src/Core/util/Constants.h:162:37: note: declared here
+  162 | EIGEN_DEPRECATED const unsigned int AlignedBit = 0x80;
+      |                                     ^~~~~~~~~~
+In file included from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Converter.h:26,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Frame.h:33,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/KeyFrame.h:28,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/MapPoint.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/FrameDrawer.h:24,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Viewer.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Tracking.h:26,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/System.h:31,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Examples_old/ROS/src/ORB_SLAM3/src/ros_mono_inertial.cc:34:
+/home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:60:82: warning: ‘Eigen::AlignedBit’ is deprecated [-Wdeprecated-declarations]
+   60 |       typedef Eigen::Map<Matrix<double, Dj, Di>, Matrix<double, Dj, Di>::Flags & AlignedBit ? Aligned : Unaligned > HessianBlockTransposedType;
+      |                                                                                  ^~~~~~~~~~
+In file included from /usr/include/eigen3/Eigen/Core:363,
+                 from /usr/include/eigen3/Eigen/LU:11,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/Sophus/sophus/so2.hpp:12,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/Sophus/sophus/se2.hpp:7,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/Sophus/sophus/geometry.hpp:7,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Frame.h:28,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/KeyFrame.h:28,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/MapPoint.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/FrameDrawer.h:24,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Viewer.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Tracking.h:26,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/System.h:31,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Examples_old/ROS/src/ORB_SLAM3/src/ros_mono_inertial.cc:34:
+/usr/include/eigen3/Eigen/src/Core/util/Constants.h:162:37: note: declared here
+  162 | EIGEN_DEPRECATED const unsigned int AlignedBit = 0x80;
+      |                                     ^~~~~~~~~~
+In file included from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:37,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Converter.h:26,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Frame.h:33,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/KeyFrame.h:28,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/MapPoint.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/FrameDrawer.h:24,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Viewer.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Tracking.h:26,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/System.h:31,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Examples_old/ROS/src/ORB_SLAM3/src/ros_mono_inertial.cc:34:
+/home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/g2o/g2o/types/../core/base_vertex.h: In instantiation of ‘class g2o::BaseVertex<3, Eigen::Matrix<double, 3, 1> >’:
+/home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/g2o/g2o/types/types_sba.h:40:35:   required from here
+/home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/g2o/g2o/types/../core/base_vertex.h:62:72: warning: ‘Eigen::AlignedBit’ is deprecated [-Wdeprecated-declarations]
+   62 |     typedef Eigen::Map<Matrix<double, D, D>, Matrix<double,D,D>::Flags & AlignedBit ? Aligned : Unaligned >  HessianBlockType;
+      |                                                                  ~~~~~~^~~~~~~~~~~~
+In file included from /usr/include/eigen3/Eigen/Core:363,
+                 from /usr/include/eigen3/Eigen/LU:11,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/Sophus/sophus/so2.hpp:12,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/Sophus/sophus/se2.hpp:7,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/Sophus/sophus/geometry.hpp:7,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Frame.h:28,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/KeyFrame.h:28,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/MapPoint.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/FrameDrawer.h:24,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Viewer.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Tracking.h:26,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/System.h:31,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Examples_old/ROS/src/ORB_SLAM3/src/ros_mono_inertial.cc:34:
+/usr/include/eigen3/Eigen/src/Core/util/Constants.h:162:37: note: declared here
+  162 | EIGEN_DEPRECATED const unsigned int AlignedBit = 0x80;
+      |                                     ^~~~~~~~~~
+In file included from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:37,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Converter.h:26,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Frame.h:33,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/KeyFrame.h:28,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/MapPoint.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/FrameDrawer.h:24,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Viewer.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Tracking.h:26,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/System.h:31,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Examples_old/ROS/src/ORB_SLAM3/src/ros_mono_inertial.cc:34:
+/home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/g2o/g2o/types/../core/base_vertex.h: In instantiation of ‘class g2o::BaseVertex<6, g2o::SE3Quat>’:
+/home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:59:33:   required from here
+/home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/g2o/g2o/types/../core/base_vertex.h:62:72: warning: ‘Eigen::AlignedBit’ is deprecated [-Wdeprecated-declarations]
+   62 |     typedef Eigen::Map<Matrix<double, D, D>, Matrix<double,D,D>::Flags & AlignedBit ? Aligned : Unaligned >  HessianBlockType;
+      |                                                                  ~~~~~~^~~~~~~~~~~~
+In file included from /usr/include/eigen3/Eigen/Core:363,
+                 from /usr/include/eigen3/Eigen/LU:11,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/Sophus/sophus/so2.hpp:12,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/Sophus/sophus/se2.hpp:7,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/Sophus/sophus/geometry.hpp:7,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Frame.h:28,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/KeyFrame.h:28,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/MapPoint.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/FrameDrawer.h:24,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Viewer.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Tracking.h:26,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/System.h:31,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Examples_old/ROS/src/ORB_SLAM3/src/ros_mono_inertial.cc:34:
+/usr/include/eigen3/Eigen/src/Core/util/Constants.h:162:37: note: declared here
+  162 | EIGEN_DEPRECATED const unsigned int AlignedBit = 0x80;
+      |                                     ^~~~~~~~~~
+In file included from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Converter.h:26,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Frame.h:33,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/KeyFrame.h:28,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/MapPoint.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/FrameDrawer.h:24,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Viewer.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Tracking.h:26,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/System.h:31,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Examples_old/ROS/src/ORB_SLAM3/src/ros_mono_inertial.cc:34:
+/home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h: In instantiation of ‘class g2o::BaseBinaryEdge<6, g2o::SE3Quat, g2o::VertexSE3Expmap, g2o::VertexSE3Expmap>’:
+/home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:83:24:   required from here
+/home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:59:80: warning: ‘Eigen::AlignedBit’ is deprecated [-Wdeprecated-declarations]
+   59 |       typedef Eigen::Map<Matrix<double, Di, Dj>, Matrix<double, Di, Dj>::Flags & AlignedBit ? Aligned : Unaligned > HessianBlockType;
+      |                                                                          ~~~~~~^~~~~~~~~~~~
+In file included from /usr/include/eigen3/Eigen/Core:363,
+                 from /usr/include/eigen3/Eigen/LU:11,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/Sophus/sophus/so2.hpp:12,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/Sophus/sophus/se2.hpp:7,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/Sophus/sophus/geometry.hpp:7,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Frame.h:28,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/KeyFrame.h:28,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/MapPoint.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/FrameDrawer.h:24,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Viewer.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Tracking.h:26,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/System.h:31,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Examples_old/ROS/src/ORB_SLAM3/src/ros_mono_inertial.cc:34:
+/usr/include/eigen3/Eigen/src/Core/util/Constants.h:162:37: note: declared here
+  162 | EIGEN_DEPRECATED const unsigned int AlignedBit = 0x80;
+      |                                     ^~~~~~~~~~
+In file included from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Converter.h:26,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Frame.h:33,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/KeyFrame.h:28,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/MapPoint.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/FrameDrawer.h:24,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Viewer.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Tracking.h:26,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/System.h:31,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Examples_old/ROS/src/ORB_SLAM3/src/ros_mono_inertial.cc:34:
+/home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:60:80: warning: ‘Eigen::AlignedBit’ is deprecated [-Wdeprecated-declarations]
+   60 |       typedef Eigen::Map<Matrix<double, Dj, Di>, Matrix<double, Dj, Di>::Flags & AlignedBit ? Aligned : Unaligned > HessianBlockTransposedType;
+      |                                                                          ~~~~~~^~~~~~~~~~~~
+In file included from /usr/include/eigen3/Eigen/Core:363,
+                 from /usr/include/eigen3/Eigen/LU:11,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/Sophus/sophus/so2.hpp:12,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/Sophus/sophus/se2.hpp:7,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/Sophus/sophus/geometry.hpp:7,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Frame.h:28,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/KeyFrame.h:28,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/MapPoint.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/FrameDrawer.h:24,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Viewer.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Tracking.h:26,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/System.h:31,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Examples_old/ROS/src/ORB_SLAM3/src/ros_mono_inertial.cc:34:
+/usr/include/eigen3/Eigen/src/Core/util/Constants.h:162:37: note: declared here
+  162 | EIGEN_DEPRECATED const unsigned int AlignedBit = 0x80;
+      |                                     ^~~~~~~~~~
+In file included from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Converter.h:26,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Frame.h:33,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/KeyFrame.h:28,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/MapPoint.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/FrameDrawer.h:24,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Viewer.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Tracking.h:26,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/System.h:31,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Examples_old/ROS/src/ORB_SLAM3/src/ros_mono_inertial.cc:34:
+/home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h: In instantiation of ‘class g2o::BaseBinaryEdge<2, Eigen::Matrix<double, 2, 1>, g2o::VertexSBAPointXYZ, g2o::VertexSE3Expmap>’:
+/home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:114:35:   required from here
+/home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:59:80: warning: ‘Eigen::AlignedBit’ is deprecated [-Wdeprecated-declarations]
+   59 |       typedef Eigen::Map<Matrix<double, Di, Dj>, Matrix<double, Di, Dj>::Flags & AlignedBit ? Aligned : Unaligned > HessianBlockType;
+      |                                                                          ~~~~~~^~~~~~~~~~~~
+In file included from /usr/include/eigen3/Eigen/Core:363,
+                 from /usr/include/eigen3/Eigen/LU:11,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/Sophus/sophus/so2.hpp:12,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/Sophus/sophus/se2.hpp:7,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/Sophus/sophus/geometry.hpp:7,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Frame.h:28,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/KeyFrame.h:28,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/MapPoint.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/FrameDrawer.h:24,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Viewer.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Tracking.h:26,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/System.h:31,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Examples_old/ROS/src/ORB_SLAM3/src/ros_mono_inertial.cc:34:
+/usr/include/eigen3/Eigen/src/Core/util/Constants.h:162:37: note: declared here
+  162 | EIGEN_DEPRECATED const unsigned int AlignedBit = 0x80;
+      |                                     ^~~~~~~~~~
+In file included from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Converter.h:26,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Frame.h:33,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/KeyFrame.h:28,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/MapPoint.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/FrameDrawer.h:24,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Viewer.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Tracking.h:26,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/System.h:31,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Examples_old/ROS/src/ORB_SLAM3/src/ros_mono_inertial.cc:34:
+/home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:60:80: warning: ‘Eigen::AlignedBit’ is deprecated [-Wdeprecated-declarations]
+   60 |       typedef Eigen::Map<Matrix<double, Dj, Di>, Matrix<double, Dj, Di>::Flags & AlignedBit ? Aligned : Unaligned > HessianBlockTransposedType;
+      |                                                                          ~~~~~~^~~~~~~~~~~~
+In file included from /usr/include/eigen3/Eigen/Core:363,
+                 from /usr/include/eigen3/Eigen/LU:11,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/Sophus/sophus/so2.hpp:12,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/Sophus/sophus/se2.hpp:7,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/Sophus/sophus/geometry.hpp:7,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Frame.h:28,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/KeyFrame.h:28,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/MapPoint.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/FrameDrawer.h:24,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Viewer.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Tracking.h:26,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/System.h:31,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Examples_old/ROS/src/ORB_SLAM3/src/ros_mono_inertial.cc:34:
+/usr/include/eigen3/Eigen/src/Core/util/Constants.h:162:37: note: declared here
+  162 | EIGEN_DEPRECATED const unsigned int AlignedBit = 0x80;
+      |                                     ^~~~~~~~~~
+In file included from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Converter.h:26,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Frame.h:33,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/KeyFrame.h:28,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/MapPoint.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/FrameDrawer.h:24,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Viewer.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Tracking.h:26,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/System.h:31,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Examples_old/ROS/src/ORB_SLAM3/src/ros_mono_inertial.cc:34:
+/home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h: In instantiation of ‘class g2o::BaseBinaryEdge<3, Eigen::Matrix<double, 3, 1>, g2o::VertexSBAPointXYZ, g2o::VertexSE3Expmap>’:
+/home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:146:41:   required from here
+/home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:59:80: warning: ‘Eigen::AlignedBit’ is deprecated [-Wdeprecated-declarations]
+   59 |       typedef Eigen::Map<Matrix<double, Di, Dj>, Matrix<double, Di, Dj>::Flags & AlignedBit ? Aligned : Unaligned > HessianBlockType;
+      |                                                                          ~~~~~~^~~~~~~~~~~~
+In file included from /usr/include/eigen3/Eigen/Core:363,
+                 from /usr/include/eigen3/Eigen/LU:11,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/Sophus/sophus/so2.hpp:12,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/Sophus/sophus/se2.hpp:7,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/Sophus/sophus/geometry.hpp:7,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Frame.h:28,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/KeyFrame.h:28,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/MapPoint.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/FrameDrawer.h:24,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Viewer.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Tracking.h:26,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/System.h:31,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Examples_old/ROS/src/ORB_SLAM3/src/ros_mono_inertial.cc:34:
+/usr/include/eigen3/Eigen/src/Core/util/Constants.h:162:37: note: declared here
+  162 | EIGEN_DEPRECATED const unsigned int AlignedBit = 0x80;
+      |                                     ^~~~~~~~~~
+In file included from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Converter.h:26,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Frame.h:33,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/KeyFrame.h:28,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/MapPoint.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/FrameDrawer.h:24,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Viewer.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Tracking.h:26,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/System.h:31,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Examples_old/ROS/src/ORB_SLAM3/src/ros_mono_inertial.cc:34:
+/home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:60:80: warning: ‘Eigen::AlignedBit’ is deprecated [-Wdeprecated-declarations]
+   60 |       typedef Eigen::Map<Matrix<double, Dj, Di>, Matrix<double, Dj, Di>::Flags & AlignedBit ? Aligned : Unaligned > HessianBlockTransposedType;
+      |                                                                          ~~~~~~^~~~~~~~~~~~
+In file included from /usr/include/eigen3/Eigen/Core:363,
+                 from /usr/include/eigen3/Eigen/LU:11,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/Sophus/sophus/so2.hpp:12,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/Sophus/sophus/se2.hpp:7,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/Sophus/sophus/geometry.hpp:7,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Frame.h:28,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/KeyFrame.h:28,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/MapPoint.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/FrameDrawer.h:24,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Viewer.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Tracking.h:26,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/System.h:31,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Examples_old/ROS/src/ORB_SLAM3/src/ros_mono_inertial.cc:34:
+/usr/include/eigen3/Eigen/src/Core/util/Constants.h:162:37: note: declared here
+  162 | EIGEN_DEPRECATED const unsigned int AlignedBit = 0x80;
+      |                                     ^~~~~~~~~~
+In file included from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:37,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Converter.h:26,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Frame.h:33,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/KeyFrame.h:28,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/MapPoint.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/FrameDrawer.h:24,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Viewer.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Tracking.h:26,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/System.h:31,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Examples_old/ROS/src/ORB_SLAM3/src/ros_mono_inertial.cc:34:
+/home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/g2o/g2o/types/../core/base_vertex.h: In instantiation of ‘class g2o::BaseVertex<7, g2o::Sim3>’:
+/home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/g2o/g2o/types/types_seven_dof_expmap.h:48:35:   required from here
+/home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/g2o/g2o/types/../core/base_vertex.h:62:72: warning: ‘Eigen::AlignedBit’ is deprecated [-Wdeprecated-declarations]
+   62 |     typedef Eigen::Map<Matrix<double, D, D>, Matrix<double,D,D>::Flags & AlignedBit ? Aligned : Unaligned >  HessianBlockType;
+      |                                                                  ~~~~~~^~~~~~~~~~~~
+In file included from /usr/include/eigen3/Eigen/Core:363,
+                 from /usr/include/eigen3/Eigen/LU:11,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/Sophus/sophus/so2.hpp:12,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/Sophus/sophus/se2.hpp:7,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/Sophus/sophus/geometry.hpp:7,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Frame.h:28,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/KeyFrame.h:28,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/MapPoint.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/FrameDrawer.h:24,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Viewer.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Tracking.h:26,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/System.h:31,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Examples_old/ROS/src/ORB_SLAM3/src/ros_mono_inertial.cc:34:
+/usr/include/eigen3/Eigen/src/Core/util/Constants.h:162:37: note: declared here
+  162 | EIGEN_DEPRECATED const unsigned int AlignedBit = 0x80;
+      |                                     ^~~~~~~~~~
+In file included from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Converter.h:26,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Frame.h:33,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/KeyFrame.h:28,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/MapPoint.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/FrameDrawer.h:24,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Viewer.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Tracking.h:26,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/System.h:31,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Examples_old/ROS/src/ORB_SLAM3/src/ros_mono_inertial.cc:34:
+/home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h: In instantiation of ‘class g2o::BaseBinaryEdge<7, g2o::Sim3, g2o::VertexSim3Expmap, g2o::VertexSim3Expmap>’:
+/home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/g2o/g2o/types/types_seven_dof_expmap.h:99:27:   required from here
+/home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:59:80: warning: ‘Eigen::AlignedBit’ is deprecated [-Wdeprecated-declarations]
+   59 |       typedef Eigen::Map<Matrix<double, Di, Dj>, Matrix<double, Di, Dj>::Flags & AlignedBit ? Aligned : Unaligned > HessianBlockType;
+      |                                                                          ~~~~~~^~~~~~~~~~~~
+In file included from /usr/include/eigen3/Eigen/Core:363,
+                 from /usr/include/eigen3/Eigen/LU:11,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/Sophus/sophus/so2.hpp:12,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/Sophus/sophus/se2.hpp:7,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/Sophus/sophus/geometry.hpp:7,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Frame.h:28,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/KeyFrame.h:28,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/MapPoint.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/FrameDrawer.h:24,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Viewer.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Tracking.h:26,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/System.h:31,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Examples_old/ROS/src/ORB_SLAM3/src/ros_mono_inertial.cc:34:
+/usr/include/eigen3/Eigen/src/Core/util/Constants.h:162:37: note: declared here
+  162 | EIGEN_DEPRECATED const unsigned int AlignedBit = 0x80;
+      |                                     ^~~~~~~~~~
+In file included from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Converter.h:26,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Frame.h:33,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/KeyFrame.h:28,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/MapPoint.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/FrameDrawer.h:24,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Viewer.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Tracking.h:26,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/System.h:31,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Examples_old/ROS/src/ORB_SLAM3/src/ros_mono_inertial.cc:34:
+/home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:60:80: warning: ‘Eigen::AlignedBit’ is deprecated [-Wdeprecated-declarations]
+   60 |       typedef Eigen::Map<Matrix<double, Dj, Di>, Matrix<double, Dj, Di>::Flags & AlignedBit ? Aligned : Unaligned > HessianBlockTransposedType;
+      |                                                                          ~~~~~~^~~~~~~~~~~~
+In file included from /usr/include/eigen3/Eigen/Core:363,
+                 from /usr/include/eigen3/Eigen/LU:11,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/Sophus/sophus/so2.hpp:12,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/Sophus/sophus/se2.hpp:7,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/Sophus/sophus/geometry.hpp:7,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Frame.h:28,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/KeyFrame.h:28,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/MapPoint.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/FrameDrawer.h:24,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Viewer.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Tracking.h:26,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/System.h:31,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Examples_old/ROS/src/ORB_SLAM3/src/ros_mono_inertial.cc:34:
+/usr/include/eigen3/Eigen/src/Core/util/Constants.h:162:37: note: declared here
+  162 | EIGEN_DEPRECATED const unsigned int AlignedBit = 0x80;
+      |                                     ^~~~~~~~~~
+In file included from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Converter.h:26,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Frame.h:33,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/KeyFrame.h:28,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/MapPoint.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/FrameDrawer.h:24,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Viewer.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Tracking.h:26,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/System.h:31,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Examples_old/ROS/src/ORB_SLAM3/src/ros_mono_inertial.cc:34:
+/home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h: In instantiation of ‘class g2o::BaseBinaryEdge<2, Eigen::Matrix<double, 2, 1>, g2o::VertexSBAPointXYZ, g2o::VertexSim3Expmap>’:
+/home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/g2o/g2o/types/types_seven_dof_expmap.h:130:36:   required from here
+/home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:59:80: warning: ‘Eigen::AlignedBit’ is deprecated [-Wdeprecated-declarations]
+   59 |       typedef Eigen::Map<Matrix<double, Di, Dj>, Matrix<double, Di, Dj>::Flags & AlignedBit ? Aligned : Unaligned > HessianBlockType;
+      |                                                                          ~~~~~~^~~~~~~~~~~~
+In file included from /usr/include/eigen3/Eigen/Core:363,
+                 from /usr/include/eigen3/Eigen/LU:11,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/Sophus/sophus/so2.hpp:12,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/Sophus/sophus/se2.hpp:7,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/Sophus/sophus/geometry.hpp:7,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Frame.h:28,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/KeyFrame.h:28,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/MapPoint.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/FrameDrawer.h:24,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Viewer.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Tracking.h:26,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/System.h:31,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Examples_old/ROS/src/ORB_SLAM3/src/ros_mono_inertial.cc:34:
+/usr/include/eigen3/Eigen/src/Core/util/Constants.h:162:37: note: declared here
+  162 | EIGEN_DEPRECATED const unsigned int AlignedBit = 0x80;
+      |                                     ^~~~~~~~~~
+In file included from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Converter.h:26,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Frame.h:33,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/KeyFrame.h:28,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/MapPoint.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/FrameDrawer.h:24,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Viewer.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Tracking.h:26,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/System.h:31,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Examples_old/ROS/src/ORB_SLAM3/src/ros_mono_inertial.cc:34:
+/home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:60:80: warning: ‘Eigen::AlignedBit’ is deprecated [-Wdeprecated-declarations]
+   60 |       typedef Eigen::Map<Matrix<double, Dj, Di>, Matrix<double, Dj, Di>::Flags & AlignedBit ? Aligned : Unaligned > HessianBlockTransposedType;
+      |                                                                          ~~~~~~^~~~~~~~~~~~
+In file included from /usr/include/eigen3/Eigen/Core:363,
+                 from /usr/include/eigen3/Eigen/LU:11,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/Sophus/sophus/so2.hpp:12,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/Sophus/sophus/se2.hpp:7,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Thirdparty/Sophus/sophus/geometry.hpp:7,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Frame.h:28,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/KeyFrame.h:28,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/MapPoint.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/FrameDrawer.h:24,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Viewer.h:23,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/Tracking.h:26,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/include/System.h:31,
+                 from /home/wsa/slam_ws/ORB_SLAM3-master/Examples_old/ROS/src/ORB_SLAM3/src/ros_mono_inertial.cc:34:
+/usr/include/eigen3/Eigen/src/Core/util/Constants.h:162:37: note: declared here
+  162 | EIGEN_DEPRECATED const unsigned int AlignedBit = 0x80;
+      |                                     ^~~~~~~~~~

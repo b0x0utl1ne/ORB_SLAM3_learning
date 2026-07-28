@@ -205,9 +205,11 @@ add_executable(mono_tum_vi
         Examples/Monocular/mono_tum_vi.cc)
 target_link_libraries(mono_tum_vi ${PROJECT_NAME})
 
-add_executable(mono_droidcam
-        Examples/Monocular/mono_droidcam.cc)
-target_link_libraries(mono_droidcam ${PROJECT_NAME})
+# USB 相机(usb_camera)自定义源码，输出到 my_cameras/bin
+add_executable(mono_usb_camera
+        ${PROJECT_SOURCE_DIR}/my_cameras/src/mono_usb_camera.cc)
+target_link_libraries(mono_usb_camera ${PROJECT_NAME})
+set_target_properties(mono_usb_camera PROPERTIES RUNTIME_OUTPUT_DIRECTORY ${PROJECT_SOURCE_DIR}/my_cameras/bin)
 
 if(realsense2_FOUND)
     add_executable(mono_realsense_t265

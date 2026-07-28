@@ -11,7 +11,7 @@
 
 # since this file is sourced either use the provided _CATKIN_SETUP_DIR
 # or fall back to the destination set at configure time
-: ${_CATKIN_SETUP_DIR:=/home/wsa/slam_ws/ORB_SLAM3-master/Examples_old/ROS/devel/.private/ORB_SLAM3}
+: ${_CATKIN_SETUP_DIR:=/home/wsa/slam_ws/ORB_SLAM3/Examples_old/ROS/devel/.private/ORB_SLAM3}
 _SETUP_UTIL="$_CATKIN_SETUP_DIR/_setup_util.py"
 unset _CATKIN_SETUP_DIR
 

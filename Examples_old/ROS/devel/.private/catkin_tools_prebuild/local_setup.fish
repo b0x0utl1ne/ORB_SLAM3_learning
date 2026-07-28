@@ -5,7 +5,7 @@
 # or fall back to the destination set at configure time
 
 if test -z $_CATKIN_SETUP_DIR
-    set _CATKIN_SETUP_DIR /home/wsa/slam_ws/ORB_SLAM3-master/Examples_old/ROS/devel/.private/catkin_tools_prebuild
+    set _CATKIN_SETUP_DIR /home/wsa/slam_ws/ORB_SLAM3/Examples_old/ROS/devel/.private/catkin_tools_prebuild
 end
 
 set CATKIN_SETUP_UTIL_ARGS "--extend --local"

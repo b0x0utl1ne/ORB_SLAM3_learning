@@ -55,10 +55,11 @@ set(COMMON_LIBS
 )
 
 # ── Nodes ────────────────────────────────────────────────────────
-add_executable(Mono            src/ros_mono.cc)
+# 自定义相机源码统一放在 my_cameras/src (Mono/Mono_Inertial 为鱼眼相机定制版)
+add_executable(Mono            ${ORB_ROOT}/my_cameras/src/ros_mono.cc)
 add_executable(Stereo          src/ros_stereo.cc)
 add_executable(RGBD            src/ros_rgbd.cc)
-add_executable(Mono_Inertial   src/ros_mono_inertial.cc)
+add_executable(Mono_Inertial   ${ORB_ROOT}/my_cameras/src/ros_mono_inertial.cc)
 add_executable(Stereo_Inertial src/ros_stereo_inertial.cc)
 
 target_link_libraries(Mono            ${COMMON_LIBS})

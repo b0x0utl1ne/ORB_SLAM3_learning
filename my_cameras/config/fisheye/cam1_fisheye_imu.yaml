@@ -1,0 +1,93 @@
+%YAML:1.0
+
+File.version: "1.0"
+
+#--------------------------------------------------------------------------------------------
+# 运行行为 (由 my_cameras/launch/run_mono*.sh 读取, ORB-SLAM3 自身忽略该键)
+#   System.SaveTrajectory: 1 = 手动结束后保存轨迹/位姿到仓库根目录
+#   System.SaveTrajectory: 0 = 手动结束后不输出轨迹/位姿文件
+#--------------------------------------------------------------------------------------------
+System.SaveTrajectory: 1
+
+#--------------------------------------------------------------------------------------------
+# Camera Parameters - extracted from bag /camera/cam1/camera_info
+# (cam_odom_scan_2026-08-05-14-23-42.bag, equidistant fisheye)
+#--------------------------------------------------------------------------------------------
+
+Camera.type: "KannalaBrandt8"
+
+# Camera calibration parameters (1280x1024 equidistant fisheye)
+Camera1.fx: 670.6934204101562
+Camera1.fy: 670.7575073242188
+Camera1.cx: 664.5028076171875
+Camera1.cy: 502.2913513183594
+
+# Equidistant distortion coefficients (Kannala-Brandt model)
+Camera1.k1: -0.07811879366636276
+Camera1.k2: -0.002685137093067169
+Camera1.k3: -0.002334177028387785
+Camera1.k4: 0.00010052700235974044
+
+# Camera resolution
+Camera.width: 1280
+Camera.height: 1024
+
+# Camera frames per second
+Camera.fps: 20
+
+# Color order of the images (0: BGR, 1: RGB. It is ignored if images are grayscale)
+Camera.RGB: 0
+
+#--------------------------------------------------------------------------------------------
+# IMU Parameters - 占位参数，必须按实际 IMU 标定结果修改!
+#   IMU.NoiseGyro / IMU.NoiseAcc : 噪声密度 (allan 方差标定)
+#   IMU.GyroWalk / IMU.AccWalk   : 偏置随机游走 (allan 方差标定)
+#   IMU.Frequency                : 实际 IMU 频率(Hz)，影响预积分
+#   IMU.T_b_c1                   : body(IMU) -> camera1 外参，当前为单位阵占位
+#--------------------------------------------------------------------------------------------
+IMU.NoiseGyro: 0.00016     # rad/s^0.5  陀螺仪噪声密度
+IMU.NoiseAcc: 0.0028       # m/s^1.5    加速度计噪声密度
+IMU.GyroWalk: 0.000022     # rad/s^1.5  陀螺仪偏置随机游走
+IMU.AccWalk: 0.00086       # m/s^2.5    加速度计偏置随机游走
+IMU.Frequency: 200.0       # Hz，按实际 IMU 输出频率修改
+
+IMU.T_b_c1: !!opencv-matrix
+   rows: 4
+   cols: 4
+   dt: f
+   data: [1.0, 0.0, 0.0, 0.0,
+          0.0, 1.0, 0.0, 0.0,
+          0.0, 0.0, 1.0, 0.0,
+          0.0, 0.0, 0.0, 1.0]
+
+#--------------------------------------------------------------------------------------------
+# ORB Parameters
+#--------------------------------------------------------------------------------------------
+
+# ORB Extractor: Number of features per image
+ORBextractor.nFeatures: 3000
+
+# ORB Extractor: Scale factor between levels in the scale pyramid
+ORBextractor.scaleFactor: 1.2
+
+# ORB Extractor: Number of levels in the scale pyramid
+ORBextractor.nLevels: 8
+
+# ORB Extractor: Fast threshold
+ORBextractor.iniThFAST: 7
+ORBextractor.minThFAST: 1
+
+#--------------------------------------------------------------------------------------------
+# Viewer Parameters
+#--------------------------------------------------------------------------------------------
+Viewer.KeyFrameSize: 0.05
+Viewer.KeyFrameLineWidth: 1.0
+Viewer.GraphLineWidth: 0.9
+Viewer.PointSize: 2.0
+Viewer.CameraSize: 0.08
+Viewer.CameraLineWidth: 3.0
+Viewer.ViewpointX: 0.0
+Viewer.ViewpointY: -0.7
+Viewer.ViewpointZ: -3.5
+Viewer.ViewpointF: 500.0
+Viewer.imageViewScale: 1.0
