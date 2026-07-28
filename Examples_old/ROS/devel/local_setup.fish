@@ -1,0 +1,1 @@
+/home/wsa/slam_ws/ORB_SLAM3-master/Examples_old/ROS/devel/.private/catkin_tools_prebuild/local_setup.fish

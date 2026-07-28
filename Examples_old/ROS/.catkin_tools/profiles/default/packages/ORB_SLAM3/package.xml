@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>ORB_SLAM3</name>
+  <version>1.0.0</version>
+  <description>ORB-SLAM3 monocular/stereo/RGB-D ROS nodes (catkin)</description>
+  <maintainer email="user@example.com">user</maintainer>
+  <license>GPLv3</license>
+
+  <buildtool_depend>catkin</buildtool_depend>
+
+  <depend>roscpp</depend>
+  <depend>cv_bridge</depend>
+  <depend>sensor_msgs</depend>
+  <depend>image_transport</depend>
+  <depend>tf</depend>
+
+  <export>
+  </export>
+</package>

@@ -1,0 +1,2 @@
+- setup-file:
+    local-name: /home/wsa/slam_ws/ORB_SLAM3-master/Examples_old/ROS/devel/.private/ORB_SLAM3/setup.sh
