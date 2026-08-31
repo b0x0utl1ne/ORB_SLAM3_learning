@@ -6,6 +6,8 @@
 
 # Unignore all dirs
 !*/
+# 许可证文件（无扩展名，需要显式放开）
+!LICENSE
 
 CMakeLists.txt.user
 CMakeLists_modified.txt
@@ -81,6 +83,9 @@ TrackLocalMapStats.txt
 TrackingTimeStats.txt
 time*
 Time*
+# 例外：第三方库源码（文件名以 time/Time 开头，不能被上面的 time*/Time* 误伤）
+!Thirdparty/DBoW2/DUtils/Timestamp.*
+!Thirdparty/g2o/g2o/stuff/timeutil.*
 Table_Euroc
 Table_TUMVI_rooms/
 *.pyc
