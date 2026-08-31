@@ -96,3 +96,8 @@ my_settings.txt
 borrar/*
 
 */ExecMean.txt
+
+# 编译产物（撤销跟踪后保持忽略）
+Examples_old/ROS/logs/
+Examples_old/ROS/devel/
+Examples_old/ROS/.catkin_tools/
