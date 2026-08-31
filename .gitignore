@@ -101,3 +101,6 @@ borrar/*
 Examples_old/ROS/logs/
 Examples_old/ROS/devel/
 Examples_old/ROS/.catkin_tools/
+
+# VS Code 编辑器配置（机器/环境相关，不跟踪）
+.vscode/
